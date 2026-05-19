@@ -1,0 +1,25 @@
+{
+  "name": "aurora-postgres-infra",
+  "version": "1.0.0",
+  "description": "CDK stack for Aurora PostgreSQL Serverless v2",
+  "bin": {
+    "infra": "bin/app.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc -w",
+    "cdk": "cdk",
+    "synth": "cdk synth",
+    "deploy": "cdk deploy",
+    "destroy": "cdk destroy"
+  },
+  "dependencies": {
+    "aws-cdk-lib": "2.150.0",
+    "constructs": "10.3.0"
+  },
+  "devDependencies": {
+    "typescript": "5.5.4",
+    "@types/node": "20.14.12",
+    "aws-cdk": "2.150.0"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "name": "access-to-aurora-migration",
+  "version": "1.0.0",
+  "description": "Microsoft Access to Aurora PostgreSQL migration pipeline",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "dependencies": {
+    "@aws-sdk/client-rds-data": "^3.1047.0",
+    "@aws-sdk/client-secrets-manager": "^3.600.0",
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "pg": "^8.12.0"
+  },
+  "devDependencies": {
+    "@types/node": "20.14.12",
+    "@types/pg": "^8.11.6",
+    "tsx": "^4.21.0",
+    "typescript": "5.5.4",
+    "vitest": "2.0.5"
+  }
+}

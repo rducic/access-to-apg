@@ -1,0 +1,66 @@
+node_modules/
+dist/
+*.js
+*.d.ts
+*.js.map
+
+# Migrations output (generated)
+migrations/ddl/
+migrations/data/
+migrations/data-full/
+migrations/transformed/
+
+# Environment and secrets
+.env
+.env.local
+.env.production
+
+# Sensitive deployment scripts (contain account-specific ARNs/endpoints)
+scripts/migrate.sh
+scripts/create-linked-access.ps1
+scripts/load-via-dataapi.ts
+scripts/load-to-aurora.ts
+scripts/load-to-aurora-v2.ts
+scripts/load-to-aurora-v3.ts
+scripts/test-connectivity.ts
+scripts/test-extraction.ts
+scripts/test-transform.ts
+scripts/check-oledb.ps1
+scripts/debug-oledb.ps1
+scripts/check-jobsettings.ps1
+scripts/check-pg-tables.ts
+scripts/check-tbluser.ts
+scripts/check-pkeys.ts
+scripts/fix-boolean-defaults.ts
+scripts/fix-varchar-lengths.ts
+scripts/fix-userlog-pk.ts
+scripts/add-primary-keys.ts
+scripts/add-remaining-pks.ts
+scripts/load-missing-table.ts
+scripts/pg-trace.ts
+scripts/test-aurora-connection.ts
+
+# Access database files
+*.accdb
+*.mdb
+*.laccdb
+*.ldb
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# CDK
+infra/cdk.out/
+infra/cdk.context.json
+infra/node_modules/
+infra/dist/
+
+# Samples (large files)
+samples/*.mdb
+samples/*.accdb
